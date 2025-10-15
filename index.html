@@ -3,16 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>belajar html dasar</title>
+    <title>Profil Mahasiswa - Rama</title>
+    <style>
+        h1 {
+            text-align: left;
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 10px;
+            background-color: aqua;
+            padding: 10px;
+            width: 100%; 
 
+        }
+        table {
+            width: 50%;
+            margin-top: 20px;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            display: inline;
+            
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            width: 30%;
+        }
+        header {
+            font-size: 20px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #555;
+            
+        }
+        ul.hobi {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        
+        }
+        ul.hobi li {
+            margin-bottom: 5px;
+            display: inline;
+            padding: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 15px;
+        }
+        nav ul li {
+            display: inline;
+        }
+        img {
+            width: 200px;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: block;
+        }
+    </style>
 </head>
 <body>
-    <p>HELLO WORLD</p>
-        <br>
-    <h1>HELLO WORLD</h1>
-    <br>
-    <h2>HELLO WORLD</h2>
+    <h1>Muhammad Rama Idznillah Firmansyah</h1>
+    <img src="https://media-cgk1-2.cdn.whatsapp.net/v/t61.24694-24/491884717_732160219639917_7709577914028855545_n.jpg?ccb=11-4&oh=01_Q5Aa2QGeApM3rdeZWNE7veK1WJ_LIPA53mscIjxBl81br1gxOw&oe=68BBF9F5&_nc_sid=5e03e0&_nc_cat=107" alt="Profil">
 
-    <p>this text is just a placeholder</p>
+    <!-- biodata -->
+
+    <!-- penggunaan tabel -->
+     <table>
+        <tr>
+            <th>NIM</th>
+            <td>: 2511080038</td>
+        </tr>
+        <tr>
+            <th>Prodi</th>
+            <td>: Informatika</td>
+        </tr>
+        <tr>
+            <th>Tanggal Lahir</th>
+            <td>: 16 Mar 2007</td>
+        </tr>
+        <tr>
+            <th>Alamat</th>
+            <td>: Perum Sindang Palay Asri, Blok. D Jl. Dukuh RT 01/05 No. 264
+                <br>
+                Kec. Cibeureum Kota Sukabumi Prov. Jawa Barat.
+            </td>
+        </tr>
+        
+    </table>
+
+    <br>
+    <br>
+
+    <!-- penggunaan list -->
+    <header>Hobi</header>
+        <ul class="hobi">
+            <li>Menonton Anime</li>
+            <li>Membaca Komik</li>
+            <li>Mengoding</li>
+            <li>Rakit PC</li>
+        </ul>
+
+    <div>
+        
+        <header>Media Sosial & WEB Favorit</header>
+        <div>
+            <nav>
+                <p>Sosial Media</p>
+                <ul>
+                    <li><a href="https://www.facebook.com/rama.idznillah/">Facebook</a></li>
+                    <li><a href="https://github.com/ramapati-byte">Github</a></li>
+                    <li><a href="#">Discord</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </nav>
+            
+            <nav>
+                <p>WEB Favorit</p>
+                <ul>
+                    <li><a href="https://favicon.io/">Favicon</a></li>
+                    <li><a href="https://tailwindcss.com/">TailwindCSS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
 </body>
 </html>
